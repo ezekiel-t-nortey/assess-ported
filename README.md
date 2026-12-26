@@ -10,6 +10,17 @@ Assess provides schools with a centralized application for managing academic inf
 
 The application is designed to simplify academic record management while supporting data synchronization with Google Sheets.
 
+
+## Download
+
+The latest Windows release of Assess is available below.
+
+**[Download Assess v1.0.0](https://github.com/Nanodev-gh/assess-ported/releases/tag/v1.0.0)**
+
+Platform: Windows 64-bit.
+
+
+
 ## Application Preview
 
 ### Landing Page
