@@ -1,4 +1,4 @@
-# Assess – School Assessment Management System
+﻿# Assess â€“ School Assessment Management System
 
 Assess is a desktop-based school assessment management system designed to help schools manage student information, academic results, and School-Based Assessment (SBA).
 
@@ -15,7 +15,7 @@ The application is designed to simplify academic record management while support
 
 The latest Windows release of Assess is available below.
 
-**[Download Assess v1.0.0](https://github.com/Nanodev-gh/assess-ported/releases/tag/v1.0.0)**
+**[Download Assess v1.0.0](https://github.com/ezekiel-t-nortey/assess-ported/releases/tag/v1.0.0)**
 
 Platform: Windows 64-bit.
 
@@ -56,16 +56,16 @@ Platform: Windows 64-bit.
 
 ```text
 AssessPorted/
-├── api/
-├── frontend/
-├── internal/
-├── app.go
-├── main.go
-├── go.mod
-├── go.sum
-├── package.json
-├── package-lock.json
-└── wails.json
+â”œâ”€â”€ api/
+â”œâ”€â”€ frontend/
+â”œâ”€â”€ internal/
+â”œâ”€â”€ app.go
+â”œâ”€â”€ main.go
+â”œâ”€â”€ go.mod
+â”œâ”€â”€ go.sum
+â”œâ”€â”€ package.json
+â”œâ”€â”€ package-lock.json
+â””â”€â”€ wails.json
 ```
 
 ## Development Setup
@@ -81,13 +81,13 @@ AssessPorted/
 Clone the repository:
 
 ```bash
-git clone https://github.com/ezekiel-t-nortey/assess-school-management.git
+git clone https://github.com/ezekiel-t-nortey/assess-ported.git
 ```
 
 Navigate into the project:
 
 ```bash
-cd assess-school-management
+cd assess-ported
 ```
 
 Install frontend dependencies:
