@@ -10,6 +10,16 @@ Assess provides schools with a centralized application for managing academic inf
 
 The application is designed to simplify academic record management while supporting data synchronization with Google Sheets.
 
+## Application Preview
+
+### Landing Page
+
+![Assess Landing Page](docs/screenshots/landing-page.png)
+
+### Login Page
+
+![Assess Login Page](docs/screenshots/login.png)
+
 ## Features
 
 - **Student Management:** Register, organize, and manage student records.
