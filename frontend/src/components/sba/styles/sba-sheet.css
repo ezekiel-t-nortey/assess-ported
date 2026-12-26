@@ -1,0 +1,137 @@
+﻿.sba-sheet {
+    /* background: transparent; */
+    /* color: #111; */
+    /* border: 1px solid #d1d5db; */
+    padding: 24px;
+    margin-bottom: 24px;
+    min-width: 1000px;
+  }
+  /* Vertically orient task column headers */
+.sba-sheet .task-header {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    text-align: center;
+    vertical-align: middle;
+    white-space: nowrap;
+    /* height: 100px; */
+    font-size: 10px;
+    /* padding: 8px 4px; */
+
+  }
+
+  .sba-sheet-header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .sba-sheet-header h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 4px;
+    text-decoration: underline;
+  }
+
+  .sba-sheet-header h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    text-decoration: underline;
+  }
+
+  .sba-sheet-details {
+    display: flex;
+    /* justify-content: space-between; */
+    flex-wrap: wrap;
+    gap:15%;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: left;
+  }
+
+  /* Second metadata row */
+.sba-sheet-roll-details {
+  display: flex;
+  /* justify-content: ; */
+  align-items: center;
+  gap: 15%;
+  margin-top: 8px;
+  width: 100%;
+  font-size: 13px;
+}
+
+.sba-sheet-roll-details > span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.sba-blank-field {
+  display: inline-block;
+  min-width: 100px;
+  height: 16px;
+  border-bottom: 1px solid #000;
+}
+
+  .sba-table-container {
+    overflow-x: auto;
+  }
+
+  .sba-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+  }
+
+  .sba-table th,
+  .sba-table td {
+    border: 1px solid #555;
+    padding: 0;
+    font-size: 13px;
+    width: 0;
+    text-align: center;
+    text-wrap: wrap;
+  }
+
+  .sba-table th {
+    /* background:red; */
+    font-weight: 700;
+    width: 5px;
+  }
+
+  .sba-table .sba-student-name {
+    text-align: left;
+    min-width: 180px;
+    white-space: nowrap;
+    padding-left: 6px;
+    /* font-size: 13px; */
+  }
+
+  .sba-table tfoot td {
+    font-weight: 700;
+    /* background: #f9fafb; */
+    text-align: left;
+    padding-left: 2%;
+  }
+
+  @media print {
+    .sba-sheet {
+      border: none;
+      margin: 5px 10px;
+      /* margin-top: 5px; */
+      padding: 20px;
+      padding-right: 40px;
+      page-break-after: always;
+    }
+
+    .sba-table-container {
+      overflow: visible;
+    }
+
+    .sba-table {
+      font-size: 10px;
+    }
+  }
+
+
+

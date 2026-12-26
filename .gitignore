@@ -1,0 +1,48 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+credentials.json
+client_secret*.json
+token.json
+tokens/
+secrets/
+
+# Dependencies
+node_modules/
+
+# Frontend build output
+frontend/dist/
+dist/
+
+# Wails build output
+build/
+bin/
+
+# Go build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+coverage.out
+
+# Local databases and data
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+
+# Local school configuration and data
+internal/store/current.json

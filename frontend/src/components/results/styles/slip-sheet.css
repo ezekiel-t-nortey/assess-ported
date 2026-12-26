@@ -1,0 +1,425 @@
+﻿.box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* margin-top: 7px; */
+    border-bottom: 0.2px dashed rgb(37, 35, 35);
+    /* padding-bottom: 2%; */
+  }
+  .box-row {
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    /* margin-top: 7px; */
+    /* border-bottom: 0.2px dashed rgb(37, 35, 35); */
+    /* padding-bottom: 2%; */
+  }
+
+
+
+  .box-grid {
+    display: flex;
+    /* border-bottom: 0.2px dashed rgb(203, 200, 200); */
+    border-bottom: 0.2px dashed rgb(37, 35, 35);
+  }
+  .box-grid-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .papper {
+    width: 90%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 0 50px;
+    border: 0.5px solid #e7eaec;
+  }
+  .label {
+    font-weight: bold;
+    font-size: 12px;
+    /* color: rgb(45, 45, 153); */
+  }
+  .label-text {
+    text-transform: uppercase;
+    font-size: 14px;
+
+  }
+  .left{
+    text-align: left;
+  }
+  .table-box {
+    /* border-bottom: 0.2px dashed rgb(203, 200, 200); */
+    border-bottom: 0.2px dashed rgb(37, 35, 35);
+    padding: 2% 0;
+  }
+  /* .table-box table td {
+    font-size: 12px;
+  } */
+  .no-bottom{
+    border-bottom: none;
+  }
+  .no-top{
+    border-top: none;
+  }
+  td,
+  th {
+    padding: 5px;
+    /* width: auto; */
+    text-align: center;
+    border: 0.5px solid #d5d5da;
+  }
+
+  table {
+    width: 100%;
+    /* border-collapse: collapse; */
+  }
+  .subject {
+    text-align: left;
+    padding-left: 7px;
+    text-transform:uppercase;
+    /* font-size: 12px; */
+  }
+
+
+  .detail-box {
+    display: flex;
+    margin-top: 12px;
+    gap: 3px;
+    /* border-bottom: 0.2px dashed rgb(203, 200, 200); */
+    background-color: aquas;
+  }
+  /* .detail-record-box {
+    flex: 6;
+  } */
+  .detail-bill-box {
+    flex: 3;
+    position: relative;
+    /* background-color: azure; */
+  }
+  .detail-table {
+    margin-right: 4px;
+    width: 100%;
+
+  }
+  .detail-table td {
+    text-align: left;
+    border: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    /* color: blue; */
+  }
+
+  .detail-table th {
+    border: none;
+    border-bottom: 0.5px solid #f1f5f8;
+    color: rgb(77, 73, 73);
+    text-transform: uppercase;
+    /* background-color: #e7eaec; */
+  }
+
+  .detail-table span {
+    font-weight: 100;
+    /* background-color: #e7eaec; */
+  }
+  /* .detail-table tr:nth-child(even){
+      background-color: rgb(253, 254, 253);
+  } */
+
+  .detail-text {
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: bold;
+    /* color: red; */
+  }
+  .amount {
+    margin-left: 50px;
+  }
+  .signature {
+    width: 120px;
+    height: 80px;
+    border: 0.3px solid #f1f5f8;
+    border-radius: 50%;
+  }
+  .signature-box {
+    position: absolute;
+    right: 13%;
+    bottom: 6%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-self: flex-end;
+    /* margin: 3%; */
+    /* background-color: aquamarine; */
+  }
+  .qr-box{
+    left: 13%;
+    /* bottom: 2%; */
+  }
+  .detail-bill-box table {
+    width: 90%;
+    position: absolute;
+    right: 0;
+  }
+  .detail-bill-box th {
+    font-size: 18px;
+    font-weight: 500;
+    border-bottom: 1px solid #f1f5f8;
+    /* color: rgb(190, 187, 187); */
+    text-transform: uppercase;
+  }
+
+  .detail-bill-box tr {
+    margin: 0;
+    padding: 0;
+  }
+  .detail-bill-box td {
+    /* border-bottom: 1px solid #f1f5f8; */
+    /* border-right: 1px solid #f1f5f8; */
+    text-align: left;
+    padding-left: 5px;
+  }
+  .base {
+    /* background-color: rgb(205, 202, 198); */
+    display: flex;
+    flex-direction: row;
+    /* border-bottom: 0.2px dashed rgb(37, 35, 35); */
+    margin-top: 12%;
+  }
+  .base-kg {
+    /* background-color: rgb(205, 202, 198); */
+    display: flex;
+    flex-direction: row;
+    /* border-bottom: 0.2px dashed rgb(37, 35, 35); */
+    margin-top: 15%;
+  }
+
+  .base-bill {
+    /* background-color: rgb(205, 202, 198); */
+    display: flex;
+    flex-direction: row;
+    border-bottom: 0.2px dashed rgb(37, 35, 35);
+    margin-top: 3%;
+  }
+
+  .desc-box {
+    margin-top: 3%;
+  }
+  .desc-text {
+    font-size: 14px;
+    /* font-weight: bold; */
+    font-style: italic;
+  }
+  .colored-th {
+    background-color: rgb(19, 19, 105);
+    color: #e7eaec;
+  }
+
+
+
+
+  html,
+  body,
+  #root {
+    height: auto !important;
+    min-height: auto !important;
+
+    overflow: visible !important;
+  }
+
+  body {
+    display: block !important;
+  }
+
+  #pdf-root {
+    display: block !important;
+
+    overflow: visible !important;
+  }
+
+
+  .pdf-page {
+    display: block;
+
+    width: 100%;
+
+    overflow: visible !important;
+
+    page-break-after: always;
+    break-after: page;
+
+    break-inside: avoid;
+  }
+
+  /* LAST PAGE */
+  .pdf-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  /* REMOVE SCREEN LAYOUT RESTRICTIONS */
+  .pdf-slip {
+    overflow: visible !important;
+
+    height: auto !important;
+    min-height: auto !important;
+
+    position: relative !important;
+  }
+
+  /* CRITICAL */
+  .full {
+    height: auto !important;
+    min-height: auto !important;
+
+    overflow: visible !important;
+  }
+
+/* Footer and Bill  */
+/* Page 1 footer */
+.slip-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  width: 100%;
+  margin-top: auto;
+  min-height: 130px;
+  position: relative;
+}
+
+.slip-footer .qr-box {
+  position: relative;
+  left: auto;
+  bottom: auto;
+}
+
+.slip-footer .signature-box {
+  position: relative;
+  right: auto;
+  bottom: auto;
+  align-self: flex-end;
+  margin-right: 5%;
+}
+
+/* Page 2: Student Bill */
+.student-bill-page {
+  break-before: page;
+  page-break-before: always;
+  width: 100%;
+  min-height: 100%;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.student-bill-content {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.student-bill-content table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.student-bill-content th {
+  font-size: 18px;
+  font-weight: 500;
+  text-transform: uppercase;
+  border-bottom: 1px solid #f1f5f8;
+}
+
+.student-bill-content td {
+  text-align: left;
+  padding: 8px;
+}
+
+
+/* Keep the all-slips print container out of the normal screen layout. */
+.all-slips-print {
+  position: absolute;
+  left: -100000px;
+  top: 0;
+  width: 100%;
+}
+
+
+
+
+
+
+  @media print {
+    @page {
+        size: A4 portrait initial;
+        margin: 0;
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      background: white !important;
+      box-shadow: none !important;
+      border: none !important;
+
+      overflow: visible !important;
+    }
+    article {
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0;
+      border: none  !important;
+      box-shadow: none;
+    }
+    .box{
+      margin-top: 8px;
+    }
+    .slip{
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+    #pdf-root {
+      display: block;
+    }
+
+    .pdf-page {
+      page-break-after: always;
+      break-after: page;
+
+      break-inside: avoid;
+    }
+    #no-print {
+      display: none !important;
+    }
+
+    .student-bill-page {
+      break-before: page;
+      page-break-before: always;
+      break-inside: avoid;
+    }
+
+    .all-slips-print {
+      position: static;
+      left: auto;
+      top: auto;
+      width: 100%;
+    }
+
+    .student-slip-print {
+      break-after: page;
+      page-break-after: always;
+      break-inside: avoid;
+    }
+
+    .student-slip-print:last-child {
+      break-after: auto;
+      page-break-after: auto;
+    }
+  }
+

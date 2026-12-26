@@ -1,0 +1,154 @@
+﻿.results-sheet {
+    /* background: #feffff; */
+    /* color: #111; */
+    padding: 24px;
+    margin-bottom: 24px;
+    min-width: 1000px;
+  }
+
+  .results-sheet-header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .results-sheet-header h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 4px;
+    text-decoration: underline;
+  }
+
+  .results-sheet-header h3 {
+    font-family: serif;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    text-decoration: underline;
+  }
+
+  .results-sheet-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15%;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: left;
+  }
+
+  .results-sheet-roll-details {
+    display: flex;
+    align-items: center;
+    gap: 15%;
+    margin-top: 8px;
+    width: 100%;
+    font-size: 13px;
+  }
+
+  .results-sheet-roll-details > span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+  }
+
+  .results-table-container {
+    overflow-x: auto;
+  }
+
+  .results-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+  }
+
+  .results-table th,
+  .results-table td {
+    border: 1px solid #555;
+    padding: 5px;
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .results-table th {
+    font-family: serif;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+
+  .results-table .results-student-name {
+    text-align: left;
+    min-width: 180px;
+    white-space: nowrap;
+    padding-left: 6px;
+  }
+
+  @media print {
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    .results-sheet {
+      border: none;
+      /* margin: 5px 10px; */
+      /* padding: 20px; */
+      min-width: unset;
+      page-break-after: auto;
+    }
+
+    .results-table-container {
+      overflow: visible;
+    }
+
+    .results-table {
+      font-size: 10px;
+    }
+
+    .results-table th,
+    .results-table td {
+      font-size: 11px;
+    }
+  }
+
+  .results-sheet-footer {
+    display: none;
+  }
+
+  /* @media print {
+    .results-sheet-footer {
+      display: block;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      padding: 5px 10px;
+      border-top: 1px solid #999;
+      font-size: 9px;
+      text-align: center;
+      color: #555;
+    }
+  } */
+
+
+  /* @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+
+  @media print {
+    html,
+    body {
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+
+    .results-sheet {
+      box-sizing: border-box;
+      width: 100%;
+      padding: 5mm !important;
+      padding-right: 10mm !important;
+      padding-bottom: 10mm !important;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+  } */
